@@ -1,5 +1,13 @@
 # Zennolab.CapMonsterCloud.Client
 
+> [!IMPORTANT]  
+> **DEPRECATED**  
+> This repository is no longer maintained and has been moved.  
+> 
+> 👉 **New official repository: [CapMonsterCloud/capmonster-python-captcha-solver](https://github.com/CapMonsterCloud/capmonster-python-captcha-solver)**  
+> 
+> Please update your references and use the new repository for all future development and updates.
+
 Official python client library for [capmonster.cloud](https://capmonster.cloud/) captcha recognition service
 
 ## Installation
